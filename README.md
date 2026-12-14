@@ -1,0 +1,2 @@
+# httpsmilzprivatevercelapp
+Deployed via Bot
