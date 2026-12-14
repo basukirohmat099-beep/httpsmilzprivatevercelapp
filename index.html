@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071329">
+<title>DEVO VERSE</title>
+<style>
+:root{--bg:#061126;--panel:#0c1c38;--panel2:#10264a;--line:#1d477c;--blue:#238cff;--cyan:#52d7ff;--txt:#e9f4ff;--muted:#8ba5c5;--red:#f04b59}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#173d70 0,#071329 48%,#030916 100%);color:var(--txt);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer;color:inherit}.app{max-width:480px;min-height:100vh;margin:auto;padding:12px 13px 88px;position:relative;overflow:hidden}
+.top{height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{display:flex;align-items:center;gap:9px;font-weight:900;letter-spacing:2px}.brandmark{width:32px;height:32px;border:1px solid #3c9eff;border-radius:50%;display:grid;place-items:center;color:#ffd36d;box-shadow:0 0 16px #168bff66;font-size:17px}.iconbtn{width:35px;height:35px;border-radius:11px;border:1px solid var(--line);background:#0b1a33}
+.page{display:none;animation:fade .2s ease}.page.active{display:block}@keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{margin:12px 0 15px;border:1px solid #23538b;border-radius:17px;overflow:hidden;min-height:170px;position:relative;background:linear-gradient(115deg,#102e59,#09152c 55%,#4c1d32)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 40%,#ffb34c44,transparent 30%),linear-gradient(90deg,transparent,#07132988)}
+.heroart{position:absolute;right:5px;top:5px;font-size:88px;filter:drop-shadow(0 0 12px #ffb84a88);opacity:.9}.herotxt{position:relative;padding:19px 16px;max-width:75%}.eyebrow{font-size:9px;letter-spacing:3px;color:#65cfff}.herotxt h1{font-size:25px;line-height:1.05;margin:8px 0 7px;letter-spacing:2px}.herotxt p{font-size:11px;color:#b7cce5;margin:0}.pill{display:inline-block;margin-top:12px;border:1px solid #3d8ed8;color:#9edcff;border-radius:30px;padding:4px 9px;font-size:9px;letter-spacing:1px}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:17px 2px 9px}.sectionhead b{font-size:12px;letter-spacing:1.5px}.sectionhead small{color:var(--muted);font-size:10px}
+.card{background:linear-gradient(145deg,#102448,#09172f);border:1px solid #1c416f;border-radius:14px;padding:13px;margin-bottom:10px;box-shadow:0 8px 22px #0003}
+.action{width:100%;border:1px solid #2865a2;background:linear-gradient(100deg,#153a68,#10264a);border-radius:11px;padding:12px;text-align:left;display:flex;align-items:center;gap:11px;margin:8px 0;min-height:49px}.action:active,.primary:active{transform:scale(.985)}.action .ico{width:29px;height:29px;border-radius:9px;background:#173f72;display:grid;place-items:center;color:#6edaff}.action span:nth-child(2){flex:1}.action strong{display:block;font-size:11px;letter-spacing:.6px}.action small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.chev{color:#66bfff;font-size:18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{padding:12px;border:1px solid #1d416e;border-radius:12px;background:#0b1b35}.stat strong{font-size:18px;color:#7ecbff;display:block}.stat small{color:var(--muted);font-size:9px;letter-spacing:1px}
+.field{margin:10px 0}.field label{display:block;font-size:10px;color:#9bb5d4;letter-spacing:1px;margin:0 0 6px}.field input,.field select{width:100%;border:1px solid #234a78;background:#061329;color:white;border-radius:9px;padding:12px;outline:none}.field input:focus,.field select:focus{border-color:#55baff;box-shadow:0 0 0 2px #238cff22}
+.primary{width:100%;border:1px solid #3e9df0;border-radius:10px;padding:13px;background:linear-gradient(100deg,#1266bd,#164b87);font-weight:800;letter-spacing:1px;font-size:11px;box-shadow:0 5px 18px #0876d544}.secondary{width:100%;border:1px solid
